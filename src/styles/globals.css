@@ -6,7 +6,7 @@
 /* Dark Mode */
 @custom-variant dark (&:is(.dark *));
 
-/* Fonts */
+/* Fonts para la escritura*/
 @font-face {
   font-family: "Geist";
   src: url("/fonts/Geist.woff2") format("woff2");
